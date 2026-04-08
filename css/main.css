@@ -1,0 +1,33 @@
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 0, "opsz" 24;
+}
+
+.editorial-shadow {
+  box-shadow: 0 24px 48px -12px rgba(112, 88, 91, 0.04);
+}
+
+.tonal-transition {
+  transition: background-color 0.4s ease, border-color 0.4s ease;
+}
+
+/* Misma familia cromática que bg-surface / surface-container (#faf9f6, tonos arena) */
+.glass-nav,
+#navbar.nav-over-hero {
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  background-color: rgba(250, 249, 246, 0.88);
+  border-bottom: 1px solid rgba(112, 88, 91, 0.08);
+}
+
+.scrolled-nav {
+  padding-top: 1rem !important;
+  padding-bottom: 1rem !important;
+}
+
+.reveal-text {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+}
+
+section[id] {
+  scroll-margin-top: 5.5rem;
+}
